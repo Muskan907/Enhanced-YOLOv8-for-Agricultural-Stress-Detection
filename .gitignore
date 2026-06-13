@@ -1,0 +1,19 @@
+# Dataset
+dataset/
+
+# YOLO outputs
+runs/
+
+# Weights
+*.pt
+*.pth
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
